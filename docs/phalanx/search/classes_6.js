@@ -1,12 +1,5 @@
 var searchData=
 [
-  ['kokkosdimtype_0',['KokkosDimType',['../struct_p_h_x_1_1_kokkos_dim_type.html',1,'PHX']]],
-  ['kokkosdimtype_3c_20datat_2c_200_20_3e_1',['KokkosDimType&lt; DataT, 0 &gt;',['../struct_p_h_x_1_1_kokkos_dim_type_3_01_data_t_00_010_01_4.html',1,'PHX']]],
-  ['kokkosviewcreatefunctor_2',['KokkosViewCreateFunctor',['../class_p_h_x_1_1_kokkos_view_create_functor.html',1,'PHX']]],
-  ['kokkosviewfactory_3',['KokkosViewFactory',['../class_p_h_x_1_1_kokkos_view_factory.html',1,'PHX']]],
-  ['kokkosviewfactory_3c_20sacado_3a_3aelrcachefad_3a_3adfad_3c_20scalart_20_3e_2c_20layout_2c_20device_20_3e_4',['KokkosViewFactory&lt; Sacado::ELRCacheFad::DFad&lt; ScalarT &gt;, Layout, Device &gt;',['../class_p_h_x_1_1_kokkos_view_factory_3_01_sacado_1_1_e_l_r_cache_fad_1_1_d_fad_3_01_scalar_t_01_4_00_01_layout_00_01_device_01_4.html',1,'PHX']]],
-  ['kokkosviewfactory_3c_20sacado_3a_3afad_3a_3adfad_3c_20scalart_20_3e_2c_20layout_2c_20device_20_3e_5',['KokkosViewFactory&lt; Sacado::Fad::DFad&lt; ScalarT &gt;, Layout, Device &gt;',['../class_p_h_x_1_1_kokkos_view_factory_3_01_sacado_1_1_fad_1_1_d_fad_3_01_scalar_t_01_4_00_01_layout_00_01_device_01_4.html',1,'PHX']]],
-  ['kokkosviewfactory_3c_20sacado_3a_3afad_3a_3aslfad_3c_20scalart_2c_20n_20_3e_2c_20layout_2c_20device_20_3e_6',['KokkosViewFactory&lt; Sacado::Fad::SLFad&lt; ScalarT, N &gt;, Layout, Device &gt;',['../class_p_h_x_1_1_kokkos_view_factory_3_01_sacado_1_1_fad_1_1_s_l_fad_3_01_scalar_t_00_01_n_01_4_00_01_layout_00_01_device_01_4.html',1,'PHX']]],
-  ['kokkosviewfactoryfunctor_7',['KokkosViewFactoryFunctor',['../class_p_h_x_1_1_kokkos_view_factory_functor.html',1,'PHX']]],
-  ['kokkosviewsizefunctor_8',['KokkosViewSizeFunctor',['../class_p_h_x_1_1_kokkos_view_size_functor.html',1,'PHX']]]
+  ['has_5fcreate_5fruntime_5funmanaged_5fview_0',['has_create_runtime_unmanaged_view',['../struct_p_h_x_1_1v__of__v__utils_1_1has__create__runtime__unmanaged__view.html',1,'PHX::v_of_v_utils']]],
+  ['has_5fcreate_5fruntime_5funmanaged_5fview_3c_20t_2c_20std_3a_3avoid_5ft_3c_20decltype_28phalanxvovmakecopywithinnerruntimeunmanagedviews_28std_3a_3adeclval_3c_20const_20t_20_26_20_3e_28_29_29_29_3e_20_3e_1',['has_create_runtime_unmanaged_view&lt; T, std::void_t&lt; decltype(phalanxVoVMakeCopyWithInnerRuntimeUnmanagedViews(std::declval&lt; const T &amp; &gt;()))&gt; &gt;',['../struct_p_h_x_1_1v__of__v__utils_1_1has__create__runtime__unmanaged__view_3_01_t_00_01std_1_1void919c1040b174f7924925888fcd2b6336.html',1,'PHX::v_of_v_utils']]]
 ];

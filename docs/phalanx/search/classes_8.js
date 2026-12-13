@@ -1,11 +1,12 @@
 var searchData=
 [
-  ['mdalayout_0',['MDALayout',['../class_p_h_x_1_1_m_d_a_layout.html',1,'PHX']]],
-  ['mdfield_1',['MDField',['../class_p_h_x_1_1_m_d_field.html',1,'PHX']]],
-  ['mdfieldreturntype_2',['MDFieldReturnType',['../struct_p_h_x_1_1_m_d_field_return_type.html',1,'PHX']]],
-  ['memorybinder_3',['MemoryBinder',['../class_p_h_x_1_1_memory_binder.html',1,'PHX']]],
-  ['memorymanager_4',['MemoryManager',['../class_p_h_x_1_1_memory_manager.html',1,'PHX']]],
-  ['meshevaluationteststruct_5',['MeshEvaluationTestStruct',['../struct_mesh_evaluation_test_struct.html',1,'']]],
-  ['missing_5fevaluator_5fexception_6',['missing_evaluator_exception',['../struct_p_h_x_1_1missing__evaluator__exception.html',1,'PHX']]],
-  ['multiple_5fevaluator_5ffor_5ffield_5fexception_7',['multiple_evaluator_for_field_exception',['../struct_p_h_x_1_1multiple__evaluator__for__field__exception.html',1,'PHX']]]
+  ['kokkosdimtype_0',['KokkosDimType',['../struct_p_h_x_1_1_kokkos_dim_type.html',1,'PHX']]],
+  ['kokkosdimtype_3c_20datat_2c_200_20_3e_1',['KokkosDimType&lt; DataT, 0 &gt;',['../struct_p_h_x_1_1_kokkos_dim_type_3_01_data_t_00_010_01_4.html',1,'PHX']]],
+  ['kokkosviewcreatefunctor_2',['KokkosViewCreateFunctor',['../class_p_h_x_1_1_kokkos_view_create_functor.html',1,'PHX']]],
+  ['kokkosviewfactory_3',['KokkosViewFactory',['../class_p_h_x_1_1_kokkos_view_factory.html',1,'PHX']]],
+  ['kokkosviewfactory_3c_20sacado_3a_3aelrcachefad_3a_3adfad_3c_20scalart_20_3e_2c_20layout_2c_20device_20_3e_4',['KokkosViewFactory&lt; Sacado::ELRCacheFad::DFad&lt; ScalarT &gt;, Layout, Device &gt;',['../class_p_h_x_1_1_kokkos_view_factory_3_01_sacado_1_1_e_l_r_cache_fad_1_1_d_fad_3_01_scalar_t_01_4_00_01_layout_00_01_device_01_4.html',1,'PHX']]],
+  ['kokkosviewfactory_3c_20sacado_3a_3afad_3a_3adfad_3c_20scalart_20_3e_2c_20layout_2c_20device_20_3e_5',['KokkosViewFactory&lt; Sacado::Fad::DFad&lt; ScalarT &gt;, Layout, Device &gt;',['../class_p_h_x_1_1_kokkos_view_factory_3_01_sacado_1_1_fad_1_1_d_fad_3_01_scalar_t_01_4_00_01_layout_00_01_device_01_4.html',1,'PHX']]],
+  ['kokkosviewfactory_3c_20sacado_3a_3afad_3a_3aslfad_3c_20scalart_2c_20n_20_3e_2c_20layout_2c_20device_20_3e_6',['KokkosViewFactory&lt; Sacado::Fad::SLFad&lt; ScalarT, N &gt;, Layout, Device &gt;',['../class_p_h_x_1_1_kokkos_view_factory_3_01_sacado_1_1_fad_1_1_s_l_fad_3_01_scalar_t_00_01_n_01_4_00_01_layout_00_01_device_01_4.html',1,'PHX']]],
+  ['kokkosviewfactoryfunctor_7',['KokkosViewFactoryFunctor',['../class_p_h_x_1_1_kokkos_view_factory_functor.html',1,'PHX']]],
+  ['kokkosviewsizefunctor_8',['KokkosViewSizeFunctor',['../class_p_h_x_1_1_kokkos_view_size_functor.html',1,'PHX']]]
 ];

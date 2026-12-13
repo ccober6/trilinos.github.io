@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['handlesrequest_0',['handlesrequest',['../class_teko_1_1_request_callback_base.html#ae599a7f3181e4614d90de864a4353664',1,'Teko::RequestCallbackBase::handlesRequest()'],['../class_teko_1_1_request_callback.html#a82211ec04dc3a9f06913769e4af4bda2',1,'Teko::RequestCallback::handlesRequest()'],['../class_teko_1_1_static_request_callback.html#a2f421bf3d0c7b8395a5f6d9551d0bd9b',1,'Teko::StaticRequestCallback::handlesRequest()']]]
+  ['jacobipreconditionerfactory_0',['JacobiPreconditionerFactory',['../class_teko_1_1_jacobi_preconditioner_factory.html#ab4dd075bd44c07d4a725498f30711f44',1,'Teko::JacobiPreconditionerFactory::JacobiPreconditionerFactory(const LinearOp &amp;invD0, const LinearOp &amp;invD1)'],['../class_teko_1_1_jacobi_preconditioner_factory.html#af99a296f8170205f65adc2a52f75f408',1,'Teko::JacobiPreconditionerFactory::JacobiPreconditionerFactory(const RCP&lt; const BlockInvDiagonalStrategy &gt; &amp;strategy)'],['../class_teko_1_1_jacobi_preconditioner_factory.html#a73e98c3ad317c780888df64781f27f5b',1,'Teko::JacobiPreconditionerFactory::JacobiPreconditionerFactory()']]]
 ];
