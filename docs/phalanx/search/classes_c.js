@@ -1,9 +1,15 @@
 var searchData=
 [
-  ['tag_0',['Tag',['../class_p_h_x_1_1_tag.html',1,'PHX']]],
-  ['templateiterator_1',['TemplateIterator',['../class_p_h_x_1_1_template_iterator.html',1,'PHX']]],
-  ['templatemanager_2',['TemplateManager',['../class_p_h_x_1_1_template_manager.html',1,'PHX']]],
-  ['templatemanager_3c_20traits_3a_3aevaltypes_2c_20phx_3a_3aevaluationcontainerbase_3c_20traits_20_3e_2c_20phx_3a_3aevaluationcontainer_3c_20_5f_2c_20traits_20_3e_20_3e_3',['TemplateManager&lt; Traits::EvalTypes, PHX::EvaluationContainerBase&lt; Traits &gt;, PHX::EvaluationContainer&lt; _, Traits &gt; &gt;',['../class_p_h_x_1_1_template_manager.html',1,'PHX']]],
-  ['templatemanager_3c_20traits_3a_3aevaltypes_2c_20phx_3a_3aevaluatorbase_3c_20traits_20_3e_2c_20phx_3a_3aevaluatorderived_3c_20_5f_2c_20traits_20_3e_20_3e_4',['TemplateManager&lt; Traits::EvalTypes, PHX::EvaluatorBase&lt; Traits &gt;, PHX::EvaluatorDerived&lt; _, Traits &gt; &gt;',['../class_p_h_x_1_1_template_manager.html',1,'PHX']]],
-  ['traitsbase_5',['TraitsBase',['../struct_p_h_x_1_1_traits_base.html',1,'PHX']]]
+  ['packsize_0',['PackSize',['../struct_p_h_x_1_1_pack_size.html',1,'PHX']]],
+  ['packsize_3c_20nextmember_2c_20parampack_2e_2e_2e_20_3e_1',['PackSize&lt; NextMember, ParamPack... &gt;',['../struct_p_h_x_1_1_pack_size_3_01_next_member_00_01_param_pack_8_8_8_01_4.html',1,'PHX']]],
+  ['packsize_3c_3e_2',['PackSize&lt;&gt;',['../struct_p_h_x_1_1_pack_size_3_4.html',1,'PHX']]],
+  ['pop_5fback_3',['pop_back',['../struct_p_h_x_1_1mpl_1_1pop__back.html',1,'PHX::mpl']]],
+  ['pop_5fback_3c_20type_5flist_3c_20t_20_3e_20_3e_4',['pop_back&lt; type_list&lt; T &gt; &gt;',['../struct_p_h_x_1_1mpl_1_1pop__back_3_01type__list_3_01_t_01_4_01_4.html',1,'PHX::mpl']]],
+  ['pop_5fback_3c_20type_5flist_3c_20t_2c_20ts_2e_2e_2e_20_3e_20_3e_5',['pop_back&lt; type_list&lt; T, Ts... &gt; &gt;',['../struct_p_h_x_1_1mpl_1_1pop__back_3_01type__list_3_01_t_00_01_ts_8_8_8_01_4_01_4.html',1,'PHX::mpl']]],
+  ['pop_5ffront_6',['pop_front',['../struct_p_h_x_1_1mpl_1_1pop__front.html',1,'PHX::mpl']]],
+  ['pop_5ffront_3c_20type_5flist_3c_20t_2c_20ts_2e_2e_2e_20_3e_20_3e_7',['pop_front&lt; type_list&lt; T, Ts... &gt; &gt;',['../struct_p_h_x_1_1mpl_1_1pop__front_3_01type__list_3_01_t_00_01_ts_8_8_8_01_4_01_4.html',1,'PHX::mpl']]],
+  ['push_5fback_8',['push_back',['../struct_p_h_x_1_1mpl_1_1push__back.html',1,'PHX::mpl']]],
+  ['push_5fback_3c_20type_5flist_3c_20ts_2e_2e_2e_20_3e_2c_20new_20_3e_9',['push_back&lt; type_list&lt; Ts... &gt;, New &gt;',['../struct_p_h_x_1_1mpl_1_1push__back_3_01type__list_3_01_ts_8_8_8_01_4_00_01_new_01_4.html',1,'PHX::mpl']]],
+  ['push_5ffront_10',['push_front',['../struct_p_h_x_1_1mpl_1_1push__front.html',1,'PHX::mpl']]],
+  ['push_5ffront_3c_20type_5flist_3c_20ts_2e_2e_2e_20_3e_2c_20new_20_3e_11',['push_front&lt; type_list&lt; Ts... &gt;, New &gt;',['../struct_p_h_x_1_1mpl_1_1push__front_3_01type__list_3_01_ts_8_8_8_01_4_00_01_new_01_4.html',1,'PHX::mpl']]]
 ];
